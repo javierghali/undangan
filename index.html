@@ -1,4 +1,4 @@
-<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Janji Kami • Undangan Pernikahan</title>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Javier &amp; Maulilda • 8 Mei 2027</title>
 <style>
 @font-face{font-family:C;src:url(assets/media1.ttf)}@font-face{font-family:C;src:url(assets/media2.ttf);font-style:italic}
 :root{--wine:#650d21;--cream:#fff3dc;--gold:#efcf99;--page:100%;--velvet:radial-gradient(ellipse at 50% 35%,#a21c2b,#71091b 58%,#430716);--line:1px solid #eac78b99}
@@ -39,7 +39,7 @@ section{position:relative;overflow:hidden;padding:clamp(76px,9vw,135px) 7%;backg
 .film{position:absolute;inset:0;overflow:hidden}
 .film video,.film img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:center 42%;box-shadow:none}
 .film:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#49041750 75%,#430716)}
-.case{background:#750b18 url(assets/media5.png) center/cover}
+.case{background:#750b18 }
 .case img{display:block;width:100%;height:100%;object-fit:cover}
 #intro[hidden],.film video[hidden]{display:none}
 #replay{position:absolute;z-index:3;top:44%;left:50%;transform:translate(-50%,-50%)}
@@ -84,19 +84,55 @@ dialog{background:transparent;border:none;padding:0;max-width:96vw}dialog::backd
 }}
 @media(max-height:480px){.bottom:before{display:none}.bottom h1{margin:8px auto;font-size:36px}.bottom small{font-size:9px}.bottom{padding-block:30px 54px}.portrait{margin:12px auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.case{perspective:1500px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#901c2b,#480513);container-type:inline-size}
+.door,.knot,.sash{position:absolute;pointer-events:none;will-change:transform}
+.l{left:0;--sign:-1;transform-origin:left center}
+.r{right:0;--sign:1;transform-origin:right center}
+.door{inset-block:0;width:50.1%;background:url(assets/velvet.webp) left center/200% 100% no-repeat;z-index:2;backface-visibility:hidden}
+.door.r,.knot.r{background-position:right center}
+.sash{width:50.1%;top:44%;height:5.6%;background:linear-gradient(#ff8991,#8d0013 8%,#ec1231 40%,#99021c 73%,#5c000d 93%,#fa4559);box-shadow:0 5px 9px #260009a8;z-index:3}
+.knot{width:44.2%;top:calc(46.8% - 22cqw);aspect-ratio:656/1199;background:url(assets/bow.webp) left center/200% 100% no-repeat;z-index:4;filter:drop-shadow(0 7px 3px #29010966)}
+.knot.l{left:6%;transform-origin:right 27%}.knot.r{right:6%;transform-origin:left 27%}
+.run .knot{animation:release 1.65s 1.65s cubic-bezier(.52,.03,.36,1) forwards}
+.run .sash{animation:slide 1.4s 2s ease-in-out forwards}
+.run .door{animation:openDoors 1.9s 3.15s cubic-bezier(.48,.02,.23,1) forwards}
+@keyframes release{0%{transform:none}25%{transform:scaleX(1.08) scaleY(.93)}46%{transform:translateX(calc(var(--sign)*10%)) rotate(calc(var(--sign)*-16deg)) scale(.8,.93)}75%{transform:translate(calc(var(--sign)*73%),35%) rotate(calc(var(--sign)*-44deg)) scale(.44,.94);opacity:.95}100%{transform:translate(calc(var(--sign)*165%),100%) rotate(calc(var(--sign)*-75deg)) scale(.13,.85);opacity:0}}
+@keyframes slide{40%{transform:scaleX(.98) rotate(calc(var(--sign)*-5deg))}100%{transform:scaleX(0) rotate(calc(var(--sign)*-65deg));opacity:0}}
+@keyframes openDoors{to{transform:rotateY(calc(var(--sign)*-99deg));filter:brightness(.64)}}
+#title{background:radial-gradient(#7a142388,transparent);border:1px solid #e9c5939c;outline:1px solid #e9c59344;outline-offset:5px;inset:5%}
+#title h1{font-size:16cqw;line-height:.86;margin:6cqw auto 2cqw}
+#title i{font-size:.58em;color:var(--gold)}
+#title .orn{font-size:5.1cqw;gap:2cqw;margin:5cqw auto}
+#title .orn:before,#title .orn:after{width:8cqw}
+#title small{font-size:3cqw}#guest{font-size:6cqw}
+.bottom h1{font-size:clamp(34px,11cqw,72px);margin:12px auto}
+.when{font-size:clamp(18px,3cqw,27px);margin-bottom:10px}
+.portrait h2{font-size:clamp(25px,6cqw,33px)}.portrait p{margin:12px 0;font-size:17px;line-height:1.4}
+.portrait a{color:var(--gold);font:13px system-ui;display:inline-block;padding:10px;text-underline-offset:4px}
+.story{padding-bottom:0}.story ol{list-style:none;display:flex;justify-content:center;gap:18px;padding:0;margin:38px auto 0;max-width:950px}
+.story li{flex:1;padding:10px;border-top:1px solid #bb9367}.story b{display:block;font:italic 44px C,serif}
+.banks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:16px auto}
+article{padding:18px 8px;border:var(--line);font-size:18px}
+article strong{display:block;user-select:all;font:21px system-ui;letter-spacing:1px;margin:7px auto}
+.copy{display:block;background:var(--cream);color:var(--wine);margin:15px auto 0}
+.copy:hover{background:var(--gold)}
+@container(max-width:640px){.story ol{display:block}.story li{margin-top:15px}}
+@media(min-aspect-ratio:3/4){@container(min-width:480px){.bottom h1{font-size:min(6.8cqw,11vh)}.bottom:before{margin:0}}}
+@media(max-height:480px){.bottom h1{font-size:30px}.when{font-size:15px}}
 </style>
 <body class=lock>
-<div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><video id=intro muted playsinline webkit-playsinline preload=none poster="assets/media5.png" src="assets/mobile6.mp4"></video><div id=title><small>The Wedding of</small><h1>Kami<br>Berdua</h1><div class=orn>✧</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
-<audio loop preload="auto" src="assets/media7.m4a"></audio><main inert><select id=size aria-label="Pilih tata letak"><option value="auto">Otomatis</option><option value="phone">HP</option><option value="tablet">Tablet</option><option value="pc">PC</option></select><button id=auto>Ⅱ　Jeda gulir</button>
-<section class=full><div class=film><video muted playsinline webkit-playsinline loop preload=auto poster="assets/media8.jpg" src="assets/mobile9.mp4"></video></div><button hidden id=replay>▶ Putar video</button><div class=bottom><small>The wedding of</small><h1>Kami Berdua</h1><button id=down>Gulir ke bawah　↓</button></div></section>
+<div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><div class="door l"></div><div class="door r"></div><div class="sash l"></div><div class="sash r"></div><div class="knot l"></div><div class="knot r"></div><div id=title><small>The Wedding of</small><h1>Javier<br><i>&amp;</i><br>Maulilda</h1><div class=orn>08 · 05 · 2027</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
+<audio loop preload="auto" src="assets/thank-god-i-found-you.mp3"></audio><main inert><select id=size aria-label="Pilih tata letak"><option value="auto">Otomatis</option><option value="phone">HP</option><option value="tablet">Tablet</option><option value="pc">PC</option></select><button id=auto>Ⅱ　Jeda gulir</button>
+<section class=full><div class=film><video muted playsinline webkit-playsinline loop preload=auto poster="assets/media8.jpg" src="assets/mobile9.mp4"></video></div><button hidden id=replay>▶ Putar video</button><div class=bottom><small>The wedding of</small><h1>Javier &amp; Maulilda</h1><div class=when>Sabtu, 8 Mei 2027</div><button id=down>Gulir ke bawah　↓</button></div></section>
 <button id=sound aria-label="Matikan suara">♫</button>
 <section class=pad id=doa><small>Menuju hari bahagia</small><div class=orn>✧</div><p class=show>Di antara tanda kebesaran-Nya, Allah menciptakan pasangan agar kita menemukan ketenteraman, serta menumbuhkan kasih dan sayang di antara kita.</p><small>Makna QS. Ar-Rum · 21</small></section>
 <section class=ivory><h2>Assalamualaikum</h2><p style="margin:24px 10%">Dengan memohon rahmat dan rida Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari pernikahan kami.</p>
-<div class="portrait show"><small>The bride</small><img src="assets/media10.webp" alt="Kedua mempelai dengan buket bunga"><h2>Mempelai Putri</h2></div><h2>&amp;</h2>
-<div class="portrait show"><small>The groom</small><img src="assets/media11.webp" alt="Kedua mempelai saling menatap"><h2>Javier</h2></div></section>
-<section class=event><h2>Wedding Event</h2><div class="card show"><small>Akad Nikah</small><p>Waktu dan lokasi akad akan kami kabarkan.</p></div><div class="card show"><small>Resepsi</small><p>Waktu dan lokasi resepsi akan kami kabarkan.</p></div></section>
-<section class=ivory><small>Dalam bingkai</small><h2>Galeri Kami</h2><div class=grid></div></section>
-<section class=pad><h2>Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah bagi kami.</p><details><summary>Hadiah pernikahan</summary><p>Rekening dan QRIS belum tersedia.</p></details><p>Terima kasih telah menjadi bagian dari hari bahagia kami.</p><div class=orn>✧</div><h2>Kami Berdua</h2></section>
+<div class="portrait show"><small>The bride</small><img src="assets/media10.webp" alt="Kedua mempelai dengan buket bunga"><h2>Maulilda Sabilah Aziz</h2><p>Putri kedua dari<br>Bapak Abdul Aziz &amp; Ibu Widya Winarni</p><a href="https://www.instagram.com/maulildaa.sa/" target="_blank" rel="noopener">@maulildaa.sa</a></div><h2>&amp;</h2>
+<div class="portrait show"><small>The groom</small><img src="assets/media11.webp" alt="Kedua mempelai saling menatap"><h2>Javier Ghali Agathon</h2><p>Putra kedua dari<br>Bapak Naf'an &amp; Ibu Vera Maharani</p><a href="https://www.instagram.com/javierghali/" target="_blank" rel="noopener">@javierghali</a></div></section>
+<section class=event><h2>Wedding Event</h2><div class="card show"><small>Akad Nikah</small><p>Sabtu, 8 Mei 2027<br><em>Waktu dan lokasi menyusul</em></p></div><div class="card show"><small>Resepsi</small><p>Sabtu, 8 Mei 2027<br>18.00 – selesai<br><em>Lokasi menyusul</em></p></div></section>
+<section class="ivory story"><small>Perjalanan kami</small><h2>Kisah Kita</h2><ol><li><b>2018</b>Kami mulai menjalin hubungan.</li><li><b>2024</b>Kami melangkah ke tahap lamaran.</li><li><b>2027</b>Pada 8 Mei, kami akan mengikat janji pernikahan.</li></ol></section><section class=ivory><small>Dalam bingkai</small><h2>Galeri Kami</h2><div class=grid></div></section>
+<section class=pad><h2>Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah bagi kami.</p><details><summary>Lihat rekening hadiah</summary><div class=banks><article><small>BCA</small><strong>2560160057</strong>Maulilda Sabilah Aziz<button class=copy>Salin nomor rekening</button></article><article><small>BCA</small><strong>5075165380</strong>Javier Ghali Agathon<button class=copy>Salin nomor rekening</button></article></div><div role=status id=notice></div></details><p>Terima kasih telah menjadi bagian dari hari bahagia kami.</p><div class=orn>✧</div><h2>Javier &amp; Maulilda</h2></section>
 </main><dialog><img alt="Foto prewedding"><button>Tutup</button></dialog>
 <script>
 const $=s=>document.querySelector(s),v=$('main video'),s=$('#sound'),d=$('dialog')
@@ -111,7 +147,7 @@ function statusAudio(){
  s.setAttribute('aria-label',off?'Putar musik':'Matikan musik')
 }
 function beginMusic(){
- if(quiet)return
+ music.volume=.5;if(quiet||!music.paused)return
  retry=false
  music.play().then(statusAudio).catch(()=>{retry=true;statusAudio()})
 }
@@ -120,7 +156,7 @@ function unlock(e){
  if(opened&&retry&&!quiet&&!s.contains(e.target))beginMusic()
 }
 for(const ev of ['click','touchend','keydown'])document.addEventListener(ev,unlock,true)
-const cover=$('#cover'),intro=$('#intro'),auto=$('#auto')
+const cover=$('#cover'),auto=$('#auto')
 const picker=$('#size')
 const widths={auto:'100%',phone:'min(100%,430px)',tablet:'min(100%,900px)',pc:'100%'}
 function layout(){
@@ -144,7 +180,7 @@ function reveal(){
 }
 function enter(tapped){
  if(opened)return
- opened=true;clearTimeout(opening);intro.pause()
+ opened=true;clearTimeout(opening);
  cover.classList.add('out');cover.inert=true
  document.body.className='';$('main').inert=false
  scrollTo(0,0);v.muted=true;music.volume=.5;statusAudio();beginMusic()
@@ -183,44 +219,31 @@ function startFilm(){
  v.play().catch(filmBackup)
 }
 replay.onclick=()=>{replay.hidden=true;v.load();startFilm()}
-let ribbonStarted=false,alternate=false
-function ribbonImage(){
- if(alternate||shown||opened)return
- alternate=true;intro.pause()
- const img=new Image()
- img.alt='Pita satin membuka undangan'
- img.onload=()=>{
-  intro.hidden=true;intro.after(img)
-  setTimeout(reveal,5800)
+
+for(const btn of document.querySelectorAll('.copy')){
+ btn.onclick=async()=>{
+  const el=btn.parentElement.querySelector('strong')
+  try{await navigator.clipboard.writeText(el.textContent);btn.textContent='✓ Tersalin';setTimeout(()=>btn.textContent='Salin nomor rekening',2200)}
+  catch{const range=document.createRange();range.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$('#notice').textContent='Tekan lama nomor yang dipilih untuk menyalinnya.'}
  }
- img.onerror=()=>{alternate=false;intro.controls=true;intro.play().catch(()=>{})}
- img.src='assets/motion6.webp'
 }
-function ribbon(){
- if(ribbonStarted||opened)return
- ribbonStarted=true
- intro.defaultMuted=true;intro.muted=true;intro.playsInline=true
- intro.onended=()=>{if(!alternate)reveal()}
- intro.onerror=ribbonImage
- if(matchMedia('(pointer:coarse), (max-width: 900px)').matches){ribbonImage();return}
- intro.play().catch(ribbonImage)
- let previous=-1
- let check=setInterval(()=>{
-  if(opened||shown||alternate){clearInterval(check);return}
-  if(document.hidden)return
-  if(intro.currentTime===previous)ribbonImage()
-  previous=intro.currentTime
- },2000)
+let running=false
+function unwrap(){
+ if(running)return
+ running=true;cover.classList.add('run')
+ setTimeout(reveal,4100)
 }
+const assets=['assets/velvet.webp','assets/bow.webp'].map(src=>{let img=new Image();img.src=src;return img.decode()})
+Promise.allSettled(assets).then(unwrap)
+setTimeout(unwrap,8000)
 cover.onclick=()=>{
  if(shown)enter(true)
- else if(!alternate&&intro.paused)intro.play().catch(ribbonImage)
+ else if(music.paused)beginMusic()
 }
 cover.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cover.click()}}
-ribbon()
 function schedule(){
  clearTimeout(timer)
- if(opened&&ready&&!paused&&!document.hidden&&!d.open)timer=setTimeout(next,5000)
+ if(opened&&ready&&!paused&&!document.hidden&&!d.open&&!$('details').open)timer=setTimeout(next,5000)
 }
 function move(to){
  cancelAnimationFrame(raf)
