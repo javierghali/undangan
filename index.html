@@ -85,21 +85,12 @@ dialog{background:transparent;border:none;padding:0;max-width:96vw}dialog::backd
 @media(max-height:480px){.bottom:before{display:none}.bottom h1{margin:8px auto;font-size:36px}.bottom small{font-size:9px}.bottom{padding-block:30px 54px}.portrait{margin:12px auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-.case{perspective:1500px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#901c2b,#480513);container-type:inline-size}
-.door,.knot,.sash{position:absolute;pointer-events:none;will-change:transform}
-.l{left:0;--sign:-1;transform-origin:left center}
-.r{right:0;--sign:1;transform-origin:right center}
-.door{inset-block:0;width:50.1%;background:url(assets/velvet.webp) left center/200% 100% no-repeat;z-index:2;backface-visibility:hidden}
-.door.r,.knot.r{background-position:right center}
-.sash{width:50.1%;top:44%;height:5.6%;background:linear-gradient(#ff8991,#8d0013 8%,#ec1231 40%,#99021c 73%,#5c000d 93%,#fa4559);box-shadow:0 5px 9px #260009a8;z-index:3}
-.knot{width:44.2%;top:calc(46.8% - 22cqw);aspect-ratio:656/1199;background:url(assets/bow.webp) left center/200% 100% no-repeat;z-index:4;filter:drop-shadow(0 7px 3px #29010966)}
-.knot.l{left:6%;transform-origin:right 27%}.knot.r{right:6%;transform-origin:left 27%}
-.run .knot{animation:release 1.65s 1.65s cubic-bezier(.52,.03,.36,1) forwards}
-.run .sash{animation:slide 1.4s 2s ease-in-out forwards}
-.run .door{animation:openDoors 1.9s 3.15s cubic-bezier(.48,.02,.23,1) forwards}
-@keyframes release{0%{transform:none}25%{transform:scaleX(1.08) scaleY(.93)}46%{transform:translateX(calc(var(--sign)*10%)) rotate(calc(var(--sign)*-16deg)) scale(.8,.93)}75%{transform:translate(calc(var(--sign)*73%),35%) rotate(calc(var(--sign)*-44deg)) scale(.44,.94);opacity:.95}100%{transform:translate(calc(var(--sign)*165%),100%) rotate(calc(var(--sign)*-75deg)) scale(.13,.85);opacity:0}}
-@keyframes slide{40%{transform:scaleX(.98) rotate(calc(var(--sign)*-5deg))}100%{transform:scaleX(0) rotate(calc(var(--sign)*-65deg));opacity:0}}
-@keyframes openDoors{to{transform:rotateY(calc(var(--sign)*-99deg));filter:brightness(.64)}}
+
+.case{overflow:hidden;isolation:isolate;container-type:inline-size;background:#730917 url(assets/media5.png) center/cover}
+.case:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 36px #31000659,inset 0 0 3px #ffdeb480;background:linear-gradient(120deg,#ffe3ad0d,transparent 43%,#27041012)}
+#title{z-index:2}
+#intro,.case img{object-fit:cover;object-position:50% 50%}
+@media(max-aspect-ratio:3/5){.case{width:100%;height:100%}.case #intro,.case img{object-fit:cover}}
 #title{background:radial-gradient(#7a142388,transparent);border:1px solid #e9c5939c;outline:1px solid #e9c59344;outline-offset:5px;inset:5%}
 #title h1{font-size:16cqw;line-height:.86;margin:6cqw auto 2cqw}
 #title i{font-size:.58em;color:var(--gold)}
@@ -123,7 +114,7 @@ article strong{display:block;user-select:all;font:21px system-ui;letter-spacing:
 .event .card{display:flex;flex-direction:column;align-items:center}.event .card p{margin-bottom:22px}.mapLink{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#711229;color:#fff3dc;text-decoration:none;font:500 14px system-ui,sans-serif;min-height:46px;padding:10px 20px;border-radius:30px;box-shadow:0 3px 10px #50091424}.mapLink:hover{background:#500915}.mapLink:focus-visible{outline:2px solid #711229;outline-offset:4px}.mapLink span{font-size:18px;color:var(--gold)}
 </style>
 <body class=lock>
-<div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><div class="door l"></div><div class="door r"></div><div class="sash l"></div><div class="sash r"></div><div class="knot l"></div><div class="knot r"></div><div id=title><small>The Wedding of</small><h1>Javier<br><i>&amp;</i><br>Maulilda</h1><div class=orn>08 · 05 · 2027</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
+<div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><video id="intro" muted playsinline webkit-playsinline preload="auto" poster="assets/media5.png" src="assets/pita9.mp4"></video><div id=title><small>The Wedding of</small><h1>Javier<br><i>&amp;</i><br>Maulilda</h1><div class=orn>08 · 05 · 2027</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
 <audio loop preload="auto" src="assets/thank-god-i-found-you.mp3"></audio><main inert><select id=size aria-label="Pilih tata letak"><option value="auto">Otomatis</option><option value="phone">HP</option><option value="tablet">Tablet</option><option value="pc">PC</option></select><button id=auto>Ⅱ　Jeda gulir</button>
 <section class=full><div class=film><video muted playsinline webkit-playsinline loop preload=auto poster="assets/media8.jpg" src="assets/mobile9.mp4"></video></div><button hidden id=replay>▶ Putar video</button><div class=bottom><small>The wedding of</small><h1>Javier &amp; Maulilda</h1><div class=when>Sabtu, 8 Mei 2027</div><button id=down>Gulir ke bawah　↓</button></div></section>
 <button id=sound aria-label="Matikan suara">♫</button>
@@ -181,7 +172,7 @@ function reveal(){
 }
 function enter(tapped){
  if(opened)return
- opened=true;clearTimeout(opening);
+ opened=true;clearTimeout(opening);ribbon.pause()
  cover.classList.add('out');cover.inert=true
  document.body.className='';$('main').inert=false
  scrollTo(0,0);v.muted=true;music.volume=.5;statusAudio();beginMusic()
@@ -228,15 +219,27 @@ for(const btn of document.querySelectorAll('.copy')){
   catch{const range=document.createRange();range.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$('#notice').textContent='Tekan lama nomor yang dipilih untuk menyalinnya.'}
  }
 }
-let running=false
-function unwrap(){
- if(running)return
- running=true;cover.classList.add('run')
- setTimeout(reveal,4100)
+const ribbon=$('#intro')
+let usingImage=false,previous=-1
+function fallback(){
+ if(usingImage||opened||shown)return
+ usingImage=true;ribbon.pause()
+ const img=new Image()
+ img.alt="Pita undangan terbuka"
+ img.onload=()=>{ribbon.hidden=true;ribbon.after(img);setTimeout(reveal,5800)}
+ img.onerror=()=>{ribbon.poster='assets/media4.png';reveal()}
+ img.src='assets/motion6.webp'
 }
-const assets=['assets/velvet.webp','assets/bow.webp'].map(src=>{let img=new Image();img.src=src;return img.decode()})
-Promise.allSettled(assets).then(unwrap)
-setTimeout(unwrap,8000)
+ribbon.defaultMuted=true;ribbon.muted=true;ribbon.playsInline=true
+ribbon.onended=()=>{if(!usingImage)reveal()}
+ribbon.onerror=fallback
+ribbon.play().catch(fallback)
+const health=setInterval(()=>{
+ if(usingImage||shown||opened){clearInterval(health);return}
+ if(document.hidden)return
+ if(ribbon.currentTime===previous)fallback()
+ previous=ribbon.currentTime
+},2300)
 cover.onclick=()=>{
  if(shown)enter(true)
  else if(music.paused)beginMusic()
@@ -287,3 +290,4 @@ const fotos=[foto4,foto5,foto6,foto7];for(let n of [5,7,4,6]){let b=document.cre
 d.onclick=()=>d.close()
 let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove('wait')}));document.querySelectorAll('.show').forEach(e=>{e.classList.add('wait');io.observe(e)})
 </script></body></html>
+
