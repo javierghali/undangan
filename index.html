@@ -68,7 +68,9 @@ dialog{background:transparent;border:none;padding:0;max-width:96vw}dialog::backd
 .event{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px;padding-inline:max(8%,(100% - 940px)/2)}
 .card{width:100%}
 }
-@container(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+.grid button{min-width:0}
+.grid button:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - clamp(8px,1.4vw,24px))/2)}
+@container(min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1020px}.grid button:last-child:nth-child(odd){grid-column:auto;width:100%}}
 @media(min-aspect-ratio:3/4){
 @container(min-width:480px){
 
@@ -311,7 +313,17 @@ const foto7='assets/media3.webp'
 const foto5='assets/media12.webp'
 const foto6='assets/media10.webp'
 const foto4='assets/media11.webp'
-const fotos=[foto4,foto5,foto6,foto7];for(let n of [5,7,4,6]){let b=document.createElement('button');b.innerHTML='<img alt="Perbesar foto '+(n-3)+'" src="'+fotos[n-4]+'">';b.onclick=()=>{d.querySelector('img').src=b.firstChild.src;d.showModal();reset()};$('.grid').append(b)}
+const fotos=[foto5,foto7,foto4,foto6,
+ 'assets/galeri-5.webp','assets/galeri-6.webp','assets/galeri-7.webp','assets/galeri-8.webp','assets/galeri-9.webp']
+fotos.forEach((src,i)=>{
+ const b=document.createElement('button'),img=document.createElement('img')
+ img.alt='Perbesar foto '+(i+1)
+ img.loading='lazy'
+ img.src=src
+ b.append(img)
+ b.onclick=()=>{const full=d.querySelector('img');full.src=src;full.alt='Foto prewedding '+(i+1);d.showModal();reset()}
+ $('.grid').append(b)
+})
 d.onclick=()=>d.close()
 let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove('wait')}));document.querySelectorAll('.show').forEach(e=>{e.classList.add('wait');io.observe(e)})
 </script><script>
@@ -376,5 +388,3 @@ let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.
  setInterval(()=>{if(visible&&!document.hidden)load()},12000)
 })()
 </script></body></html>
-
-
