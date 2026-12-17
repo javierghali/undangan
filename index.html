@@ -113,6 +113,18 @@ article strong{display:block;user-select:all;font:21px system-ui;letter-spacing:
 @media(max-height:480px){.bottom h1{font-size:30px}.when{font-size:15px}}
 .event .card{display:flex;flex-direction:column;align-items:center}.event .card p{margin-bottom:22px}.mapLink{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#711229;color:#fff3dc;text-decoration:none;font:500 14px system-ui,sans-serif;min-height:46px;padding:10px 20px;border-radius:30px;box-shadow:0 3px 10px #50091424}.mapLink:hover{background:#500915}.mapLink:focus-visible{outline:2px solid #711229;outline-offset:4px}.mapLink span{font-size:18px;color:var(--gold)}
 .wedding-title{text-transform:none}
+#book form,#notes{max-width:540px;margin:24px auto;text-align:left;font:15px/1.55 system-ui,sans-serif}
+#book label{display:block;font-weight:600;margin:14px 0}
+#book input,#book textarea{display:block;width:100%;box-sizing:border-box;font:400 16px/1.5 system-ui;color:#521128;background:#fffdf8;border:1px solid #b58a68;border-radius:10px;padding:11px 14px;margin-top:6px;resize:vertical;outline-color:#8a2c40}
+#book form button{font-size:15px;width:100%;margin:16px 0 8px}
+#book button:disabled{opacity:.65}
+#book aside{font-size:13px;color:#754b44}
+#notes>div{border-top:1px solid #cba87e;padding:17px 2px;overflow-wrap:anywhere}
+#notes b{font:600 22px/1.3 Georgia,serif}
+#notes p{white-space:pre-wrap;margin:6px 0;color:#442731}
+#notes{max-height:52vh;overflow:auto;padding-right:8px}
+#book [role=status]{text-align:center}
+#book [hidden]{display:none}
 </style>
 <body class=lock>
 <div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><video id="intro" muted playsinline webkit-playsinline preload="auto" poster="assets/media5.png" src="assets/pita9.mp4"></video><div id=title><small class="wedding-title">The Wedding Of</small><h1>Javier<br><i>&amp;</i><br>Maulilda</h1><div class=orn>08 · 05 · 2027</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
@@ -121,11 +133,22 @@ article strong{display:block;user-select:all;font:21px system-ui;letter-spacing:
 <button id=sound aria-label="Matikan suara">♫</button>
 <section class=pad id=doa><small>Menuju hari bahagia</small><div class=orn>✧</div><p class=show>Di antara tanda kebesaran-Nya, Allah menciptakan pasangan agar kita menemukan ketenteraman, serta menumbuhkan kasih dan sayang di antara kita.</p><small>Makna QS. Ar-Rum · 21</small></section>
 <section class=ivory><h2>Assalamualaikum</h2><p style="margin:24px 10%">Dengan memohon rahmat dan rida Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari pernikahan kami.</p>
-<div class="portrait show"><small>The bride</small><img src="assets/media10.webp" alt="Kedua mempelai dengan buket bunga"><h2>Maulilda Sabilah Aziz</h2><p>Putri kedua dari<br>Bapak Abdul Aziz &amp; Ibu Widya Winarni</p><a href="https://www.instagram.com/maulildaa.sa/" target="_blank" rel="noopener">@maulildaa.sa</a></div><h2>&amp;</h2>
-<div class="portrait show"><small>The groom</small><img src="assets/media11.webp" alt="Kedua mempelai saling menatap"><h2>Javier Ghali Agathon</h2><p>Putra kedua dari<br>Bapak Naf'an &amp; Ibu Vera Maharani</p><a href="https://www.instagram.com/javierghali/" target="_blank" rel="noopener">@javierghali</a></div></section>
+<div class="portrait show"><small>The bride</small><img src="assets/maulilda.webp" style="object-position:50% 100%" alt="Maulilda Sabilah Aziz"><h2>Maulilda Sabilah Aziz</h2><p>Putri kedua dari<br>Bapak Abdul Aziz &amp; Ibu Widya Winarni</p><a href="https://www.instagram.com/maulildaa.sa/" target="_blank" rel="noopener">@maulildaa.sa</a></div><h2>&amp;</h2>
+<div class="portrait show"><small>The groom</small><img src="assets/javier.webp" style="object-position:50% 55%" alt="Javier Ghali Agathon"><h2>Javier Ghali Agathon</h2><p>Putra kedua dari<br>Bapak Naf'an &amp; Ibu Vera Maharani</p><a href="https://www.instagram.com/javierghali/" target="_blank" rel="noopener">@javierghali</a></div></section>
 <section class=event><h2>Wedding Event</h2><div class="card show"><small>Akad Nikah</small><p>Sabtu, 8 Mei 2027<br><em>Jam akad menyusul</em></p><a class="mapLink" href="https://maps.app.goo.gl/E3ZyrJ1jTYuGqeKbA" target="_blank" rel="noopener noreferrer">Buka Google Maps <span aria-hidden="true">↗</span></a></div><div class="card show"><small>Resepsi</small><p>Sabtu, 8 Mei 2027<br>18.00 – selesai</p><a class="mapLink" href="https://maps.app.goo.gl/E3ZyrJ1jTYuGqeKbA" target="_blank" rel="noopener noreferrer">Buka Google Maps <span aria-hidden="true">↗</span></a></div></section>
 <section class="ivory story"><small>Perjalanan kami</small><h2>Kisah Kita</h2><ol><li><b>2018</b>Kami mulai menjalin hubungan.</li><li><b>2024</b>Kami melangkah ke tahap lamaran.</li><li><b>2027</b>Pada 8 Mei, kami akan mengikat janji pernikahan.</li></ol></section><section class=ivory><small>Dalam bingkai</small><h2>Galeri Kami</h2><div class=grid></div></section>
-<section class=pad><h2>Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah bagi kami.</p><details><summary>Lihat rekening hadiah</summary><div class=banks><article><small>BCA</small><strong>2560160057</strong>Maulilda Sabilah Aziz<button class=copy>Salin nomor rekening</button></article><article><small>BCA</small><strong>5075165380</strong>Javier Ghali Agathon<button class=copy>Salin nomor rekening</button></article></div><div role=status id=notice></div></details><p>Terima kasih telah menjadi bagian dari hari bahagia kami.</p><div class=orn>✧</div><h2>Javier &amp; Maulilda</h2></section>
+<section class=pad><h2>Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah bagi kami.</p><details><summary>Lihat rekening hadiah</summary><div class=banks><article><small>BCA</small><strong>2560160057</strong>Maulilda Sabilah Aziz<button class=copy>Salin nomor rekening</button></article><article><small>BCA</small><strong>5075165380</strong>Javier Ghali Agathon<button class=copy>Salin nomor rekening</button></article></div><div role=status id=notice></div></details></section><section class=ivory id=book>
+<small>Untuk Javier &amp; Maulilda</small>
+<h2>Ucapan &amp; Doa</h2>
+<form id=wish>
+<label>Nama pengirim<input name=sender required maxlength=60 placeholder="Nama Anda" autocomplete=name></label>
+<label>Ucapan dan doa<textarea name=message required maxlength=500 rows=4 placeholder="Tuliskan doa untuk kami…"></textarea></label>
+<aside>Nama dan ucapan Anda akan terlihat oleh semua tamu yang membuka undangan ini.</aside>
+<button>Kirim ucapan</button><div role=status></div>
+</form>
+<div id=notes tabindex=0 aria-label="Ucapan terbaru"></div>
+<button id=more hidden>Lihat ucapan sebelumnya</button>
+</section><section class=pad><p>Terima kasih telah menjadi bagian dari hari bahagia kami.</p><div class=orn>✧</div><h2>Javier &amp; Maulilda</h2></section>
 </main><dialog><img alt="Foto prewedding"><button>Tutup</button></dialog>
 <script>
 const $=s=>document.querySelector(s),v=$('main video'),s=$('#sound'),d=$('dialog')
@@ -246,9 +269,10 @@ cover.onclick=()=>{
  else if(music.paused)beginMusic()
 }
 cover.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cover.click()}}
+
 function schedule(){
  clearTimeout(timer)
- if(opened&&ready&&!paused&&!document.hidden&&!d.open&&!$('details').open)timer=setTimeout(next,5000)
+ if(opened&&ready&&!paused&&!document.hidden&&!d.open&&!$('details').open&&!$('#book').matches(':focus-within'))timer=setTimeout(next,5000)
 }
 function move(to){
  cancelAnimationFrame(raf)
@@ -290,5 +314,67 @@ const foto4='assets/media11.webp'
 const fotos=[foto4,foto5,foto6,foto7];for(let n of [5,7,4,6]){let b=document.createElement('button');b.innerHTML='<img alt="Perbesar foto '+(n-3)+'" src="'+fotos[n-4]+'">';b.onclick=()=>{d.querySelector('img').src=b.firstChild.src;d.showModal();reset()};$('.grid').append(b)}
 d.onclick=()=>d.close()
 let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove('wait')}));document.querySelectorAll('.show').forEach(e=>{e.classList.add('wait');io.observe(e)})
+</script><script>
+;(()=>{
+ const book=$('#book'),form=$('#wish'),list=$('#notes'),more=$('#more'),status=$('#wish [role=status]'),send=$('#wish button')
+ const items=new Map()
+ let busy=false,visible=false
+ async function call(name,data){
+  const res=await fetch('https://nzcnrainwijanjehiuqp.supabase.co/rest/v1/rpc/jm_'+name,{method:'POST',headers:{apikey:'sb_publishable_EhX6VaGJYoPzZVkHfUXl2w_TnZo8HS4','Content-Type':'application/json'},body:JSON.stringify(data)})
+  if(!res.ok)throw Error(String(res.status))
+  return res.json()
+ }
+ function show(rows,older=false){
+  let prev=list.scrollHeight,top=list.scrollTop
+  for(const row of rows){
+   if(items.has(row.id))continue
+   const div=document.createElement('div'),b=document.createElement('b'),p=document.createElement('p')
+   b.textContent=row.sender;p.textContent=row.message;div.append(b,p)
+   items.set(row.id,div)
+   if(items.size===1)list.replaceChildren()
+   list.insertBefore(div,[...items].filter(([id])=>id<row.id).sort((a,b)=>b[0]-a[0])[0]?.[1]||null)
+  }
+  if(items.size===20&&!older)more.hidden=false
+  if(!items.size)list.textContent='Belum ada ucapan. Jadilah yang pertama menulis doa untuk kami.'
+  if(top>10)list.scrollTop=top+list.scrollHeight-prev
+ }
+ async function load(older=null){
+  if(busy)return
+  busy=more.disabled=true
+  try{
+   const rows=await call('wishes',{older})
+   if(older||!items.size||items.size<20)more.hidden=rows.length<20
+   show(rows,older)
+   if(older)list.scrollTop+=list.clientHeight*.75
+  }catch{
+   if(!items.size)list.textContent='Ucapan belum bisa dimuat. Kami akan mencoba lagi.'
+   else if(older)status.textContent='Belum bisa memuat ucapan sebelumnya. Silakan coba lagi.'
+  }finally{busy=more.disabled=false}
+ }
+ more.onclick=()=>load(Math.min(...items.keys()))
+ form.onsubmit=async e=>{
+  e.preventDefault()
+  const who=form.elements.sender.value.trim(),body=form.elements.message.value.trim()
+  if(!who||!body){status.textContent='Isi nama dan ucapan terlebih dahulu.';return}
+  if(send.disabled)return
+  send.disabled=true;status.textContent='Mengirim…'
+  try{
+   const rows=await call('send',{who,body})
+   show(rows);list.scrollTop=0;form.reset();status.textContent='Terima kasih! Ucapan Anda sudah tampil.'
+   list.scrollIntoView({behavior:'smooth',block:'nearest'})
+  }catch(err){status.textContent=err.message==='429'?'Periksa daftar ucapan atau tunggu satu menit sebelum mengirim lagi.':'Ucapan belum terkonfirmasi. Periksa koneksi dan daftar ucapan.'}
+  finally{send.disabled=false}
+ }
+ book.addEventListener('focusin',()=>{cancelAnimationFrame(raf);clearTimeout(timer)})
+ book.addEventListener('focusout',()=>setTimeout(schedule,0))
+ new IntersectionObserver(([entry])=>{
+  visible=entry.isIntersecting
+  if(visible&&entry.intersectionRatio>=.25&&!paused){paused=true;auto.textContent="▶　Lanjut gulir"}
+  if(visible)load()
+  schedule()
+ },{threshold:[0,.25]}).observe(book)
+ setInterval(()=>{if(visible&&!document.hidden)load()},12000)
+})()
 </script></body></html>
+
 
