@@ -14,7 +14,7 @@ h1,h2{font:italic 400 clamp(41px,8vw,72px)/1.1 C,Georgia,serif}
 .orn:before,.orn:after{content:"";height:1px;width:55px;background:currentColor;opacity:.6}
 #cover{position:fixed;inset:0;z-index:10;background:var(--velvet);display:grid;place-items:center;overflow:hidden;cursor:pointer;transition:opacity 1.1s}
 #cover[hidden]{display:none}#cover.out{opacity:0;pointer-events:none}
-#cover:before,.full:before,.pad:before,.event:before{content:"";position:absolute;inset:clamp(10px,2vmin,28px);border:var(--line);outline:1px solid #edc48742;outline-offset:5px;pointer-events:none}
+#cover:before,.pad:before,.event:before{content:"";position:absolute;inset:clamp(10px,2vmin,28px);border:var(--line);outline:1px solid #edc48742;outline-offset:5px;pointer-events:none}
 .case{position:relative;height:min(91vh,162vw);height:min(91dvh,161.77vw);aspect-ratio:9/16;box-shadow:0 20px 55px #2500069c,0 0 0 2px #ca995b,0 0 0 6px #5a0417,0 0 0 7px #d8ac70}
 #intro,.full video{display:block;width:100%;height:100%;object-fit:cover}
 #title{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;opacity:0;transform:translateY(12px);transition:1s;text-shadow:0 2px 8px #41000b;background:radial-gradient(#43000e77,transparent 68%);padding:5%}
@@ -35,7 +35,15 @@ h1,h2{font:italic 400 clamp(41px,8vw,72px)/1.1 C,Georgia,serif}
 select option{background:var(--wine)}
 section{position:relative;overflow:hidden;padding:clamp(76px,9vw,135px) 7%;background:var(--velvet)}
 .full{height:100vh;height:100dvh;min-height:320px;padding:0;display:grid;place-items:center}
-.full video{position:absolute;inset:0;object-position:50% 40%}
+
+.film{position:absolute;inset:0;overflow:hidden}
+.film video,.film img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:center 42%;box-shadow:none}
+.film:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#49041750 75%,#430716)}
+.case{background:#750b18 url(assets/media5.png) center/cover}
+.case img{display:block;width:100%;height:100%;object-fit:cover}
+#intro[hidden],.film video[hidden]{display:none}
+#replay{position:absolute;z-index:3;top:44%;left:50%;transform:translate(-50%,-50%)}
+
 .bottom{position:absolute;bottom:0;width:100%;padding:120px 12px 78px;background:linear-gradient(transparent,#360411e8 67%,#430716)}
 .bottom h1{margin:10px auto 20px;font-size:clamp(43px,12cqw,76px)}
 #down{background:transparent;color:var(--cream);border:0;border-bottom:var(--line);border-radius:0;box-shadow:none;letter-spacing:2px;padding:9px 0;font-size:11px}
@@ -63,9 +71,14 @@ dialog{background:transparent;border:none;padding:0;max-width:96vw}dialog::backd
 @container(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
 @media(min-aspect-ratio:3/4){
 @container(min-width:480px){
-.full{display:flex;justify-content:center;align-items:center;gap:clamp(20px,6cqw,115px);padding:0 5%}
-.full video{position:relative;inset:auto;width:min(40cqw,46dvh);height:auto;aspect-ratio:9/16;object-fit:contain;box-shadow:0 15px 48px #32031280,0 0 0 2px #b8824c,0 0 0 6px #650d21,0 0 0 7px #e6c38b}
-.bottom{position:relative;bottom:auto;width:min(43cqw,620px);background:none;padding:0}
+
+.full{display:block;background:radial-gradient(ellipse at 65% 45%,#92192b,#590618 74%)}
+.full:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#43071615,transparent 30%,#54061438 65%,#43071650);pointer-events:none}
+.film{width:min(68cqw,93dvh);height:100%;left:calc(29% - min(34cqw,46.5dvh));mask-image:linear-gradient(90deg,transparent,#000 23%,#000 72%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 23%,#000 72%,transparent)}
+.film video,.film img{object-position:center 43%}
+.film:after{background:linear-gradient(transparent 78%,#55071966)}
+.bottom{position:absolute;z-index:1;left:54%;top:50%;transform:translateY(-50%);bottom:auto;width:43%;background:none;padding:0}
+#replay{left:29%}
 .bottom h1{font-size:clamp(38px,min(7.6cqw,13dvh),106px);line-height:1.05;margin:22px auto}
 .bottom:before{content:"✧";display:block;font-size:36px;color:var(--gold);margin-bottom:14px}
 }}
@@ -73,9 +86,9 @@ dialog{background:transparent;border:none;padding:0;max-width:96vw}dialog::backd
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <body class=lock>
-<div id=cover role=button tabindex=0 aria-label="Buka undangan sekarang"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><video id=intro autoplay muted playsinline preload=auto poster="assets/media5.png" src="assets/media6.mp4"></video><div id=title><small>The Wedding of</small><h1>Kami<br>Berdua</h1><div class=orn>✧</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
+<div id=cover role=button tabindex=0 aria-label="Mulai animasi undangan"><svg class="sprig" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><g id="bud"><path d="M90 130Q12 117 54 46Q70 20 90 10Q75 54 99 76Q129 101 90 130M90 130Q55 78 89 13M89 130Q149 99 139 53Q104 81 113 110M65 114Q67 70 18 66Q23 108 65 114M60 108L27 74M116 103L135 64"/><circle cx="112" cy="48" r="4"/><circle cx="73" cy="84" r="3"/><path d="M82 130L90 119L98 130Z" fill="currentColor"/></g><use href="#bud" transform="rotate(180 90 130)"/></svg><svg class="sprig right" aria-hidden="true" viewBox="0 0 180 260" fill="none" stroke="currentColor" stroke-width="1.2"><use href="#bud"/><use href="#bud" transform="rotate(180 90 130)"/></svg><div class=case><video id=intro muted playsinline webkit-playsinline preload=none poster="assets/media5.png" src="assets/mobile6.mp4"></video><div id=title><small>The Wedding of</small><h1>Kami<br>Berdua</h1><div class=orn>✧</div><small>Kepada Yth.</small><strong id=guest>Tamu Undangan</strong></div></div></div>
 <audio loop preload="auto" src="assets/media7.m4a"></audio><main inert><select id=size aria-label="Pilih tata letak"><option value="auto">Otomatis</option><option value="phone">HP</option><option value="tablet">Tablet</option><option value="pc">PC</option></select><button id=auto>Ⅱ　Jeda gulir</button>
-<section class=full><video muted playsinline loop preload=metadata poster="assets/media8.jpg" src="assets/media9.mp4"></video><div class=bottom><small>The wedding of</small><h1>Kami Berdua</h1><button id=down>Gulir ke bawah　↓</button></div></section>
+<section class=full><div class=film><video muted playsinline webkit-playsinline loop preload=auto poster="assets/media8.jpg" src="assets/mobile9.mp4"></video></div><button hidden id=replay>▶ Putar video</button><div class=bottom><small>The wedding of</small><h1>Kami Berdua</h1><button id=down>Gulir ke bawah　↓</button></div></section>
 <button id=sound aria-label="Matikan suara">♫</button>
 <section class=pad id=doa><small>Menuju hari bahagia</small><div class=orn>✧</div><p class=show>Di antara tanda kebesaran-Nya, Allah menciptakan pasangan agar kita menemukan ketenteraman, serta menumbuhkan kasih dan sayang di antara kita.</p><small>Makna QS. Ar-Rum · 21</small></section>
 <section class=ivory><h2>Assalamualaikum</h2><p style="margin:24px 10%">Dengan memohon rahmat dan rida Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari pernikahan kami.</p>
@@ -122,6 +135,8 @@ picker.onchange=()=>{
 history.scrollRestoration='manual'
 scrollTo(0,0)
 let opened=false,paused=false,timer,raf,opening,shown=false
+let ready=false,backup=false,watch,lastTime=0,stuck=0
+const replay=$('#replay')
 function reveal(){
  if(opened||shown)return
  shown=true;cover.classList.add('reveal')
@@ -133,18 +148,79 @@ function enter(tapped){
  cover.classList.add('out');cover.inert=true
  document.body.className='';$('main').inert=false
  scrollTo(0,0);v.muted=true;music.volume=.5;statusAudio();beginMusic()
- v.play().catch(()=>{v.controls=true})
- setTimeout(()=>cover.hidden=true,1400);schedule()
+
+ startFilm()
+ setTimeout(()=>cover.hidden=true,1400)
 }
-intro.onended=intro.onerror=reveal
-intro.ontimeupdate=()=>{if(intro.currentTime>5.48)reveal()}
-intro.muted=true;intro.play().catch(()=>{})
-setTimeout(reveal,7500)
-cover.onclick=()=>enter(true)
-cover.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enter(true)}}
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden&&opened&&!backup&&v.paused&&scrollY<innerHeight)v.play().catch(filmBackup)
+})
+function moving(){
+ if(ready)return
+ ready=true;replay.hidden=true;schedule()
+}
+function filmBackup(){
+ if(backup||!opened)return
+ backup=true;clearInterval(watch);v.pause()
+ let img=new Image()
+ img.alt='Prewedding kami'
+ img.onload=()=>{v.hidden=true;v.after(img);moving()}
+ img.onerror=()=>{backup=false;replay.hidden=false}
+ img.src='assets/motion9.webp'
+}
+function startFilm(){
+ clearInterval(watch)
+ v.defaultMuted=true;v.muted=true;v.playsInline=true
+ v.ontimeupdate=()=>{if(v.currentTime>.08&&!backup)moving()}
+ v.onerror=filmBackup
+ stuck=0
+ watch=setInterval(()=>{
+  if(document.hidden||backup||scrollY>innerHeight*.85)return
+  if(v.currentTime===lastTime)stuck++;else stuck=0
+  lastTime=v.currentTime
+  if(stuck>=5)filmBackup()
+ },850)
+ v.play().catch(filmBackup)
+}
+replay.onclick=()=>{replay.hidden=true;v.load();startFilm()}
+let ribbonStarted=false,alternate=false
+function ribbonImage(){
+ if(alternate||shown||opened)return
+ alternate=true;intro.pause()
+ const img=new Image()
+ img.alt='Pita satin membuka undangan'
+ img.onload=()=>{
+  intro.hidden=true;intro.after(img)
+  setTimeout(reveal,5800)
+ }
+ img.onerror=()=>{alternate=false;intro.controls=true;intro.play().catch(()=>{})}
+ img.src='assets/motion6.webp'
+}
+function ribbon(){
+ if(ribbonStarted||opened)return
+ ribbonStarted=true
+ intro.defaultMuted=true;intro.muted=true;intro.playsInline=true
+ intro.onended=()=>{if(!alternate)reveal()}
+ intro.onerror=ribbonImage
+ if(matchMedia('(pointer:coarse), (max-width: 900px)').matches){ribbonImage();return}
+ intro.play().catch(ribbonImage)
+ let previous=-1
+ let check=setInterval(()=>{
+  if(opened||shown||alternate){clearInterval(check);return}
+  if(document.hidden)return
+  if(intro.currentTime===previous)ribbonImage()
+  previous=intro.currentTime
+ },2000)
+}
+cover.onclick=()=>{
+ if(shown)enter(true)
+ else if(!alternate&&intro.paused)intro.play().catch(ribbonImage)
+}
+cover.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cover.click()}}
+ribbon()
 function schedule(){
  clearTimeout(timer)
- if(opened&&!paused&&!document.hidden&&!d.open)timer=setTimeout(next,5000)
+ if(opened&&ready&&!paused&&!document.hidden&&!d.open)timer=setTimeout(next,5000)
 }
 function move(to){
  cancelAnimationFrame(raf)
